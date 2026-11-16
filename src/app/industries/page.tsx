@@ -167,6 +167,13 @@ export default function IndustriesPage() {
                   height={280}
                   className="h-24 w-auto object-contain sm:h-28"
                 />
+                <Image
+                  src="/images/cmmc-level-2.png"
+                  alt="CMMC Level 2 Certified"
+                  width={523}
+                  height={505}
+                  className="h-24 w-auto object-contain sm:h-28"
+                />
               </div>
             </Link>
           </div>

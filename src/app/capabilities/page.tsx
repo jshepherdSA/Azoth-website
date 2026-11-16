@@ -171,6 +171,13 @@ export default function CapabilitiesPage() {
                   height={280}
                   className="h-11 w-auto object-contain sm:h-24 lg:h-16 xl:h-24"
                 />
+                <Image
+                  src="/images/cmmc-level-2.png"
+                  alt="CMMC Level 2 Certified"
+                  width={523}
+                  height={505}
+                  className="h-11 w-auto object-contain sm:h-24 lg:h-16 xl:h-24"
+                />
               </div>
               <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 sm:p-6">
                 <div>

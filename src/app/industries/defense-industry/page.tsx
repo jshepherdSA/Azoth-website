@@ -14,10 +14,13 @@ export const metadata: Metadata = {
 const intro =
   "We serve a diverse range of industries where precision, performance, and speed matter most. From automotive and aerospace to medical, defense, and energy, we deliver tailored additive manufacturing solutions that meet industry-specific standards and accelerate time to market.";
 
-const galleryPhotos: GalleryPhoto[] = Array.from({ length: 13 }, (_, i) => ({
-  src: `/images/defense-new-${i + 1}.png`,
-  alt: `Defense component produced with metal additive manufacturing (${i + 1})`,
-}));
+const galleryPhotos: GalleryPhoto[] = [
+  { src: "/images/blisk.PNG", alt: "Metal additively manufactured blisk", fit: "contain" },
+  ...Array.from({ length: 13 }, (_, i) => ({
+    src: `/images/defense-new-${i + 1}.png`,
+    alt: `Defense component produced with metal additive manufacturing (${i + 1})`,
+  })),
+];
 
 const advanced = [
   "Defense manufacturing demands precision, reliability, and secure, domestic production. Components must perform in extreme environments while meeting strict compliance and traceability requirements.",

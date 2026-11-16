@@ -7,6 +7,7 @@ const certifications = [
   { src: "/images/aiag.svg", alt: "AIAG", w: 150, h: 40 },
   { src: "/images/made-in-usa.svg", alt: "Made in USA", w: 77, h: 59 },
   { src: "/images/itar.svg", alt: "ITAR Registered", w: 138, h: 57 },
+  { src: "/images/cmmc-level-2.png", alt: "CMMC Level 2 Certified", w: 523, h: 505 },
 ];
 
 export function Certifications() {

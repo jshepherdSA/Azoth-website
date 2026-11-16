@@ -3,7 +3,9 @@
 import { useRef } from "react";
 import Image from "next/image";
 
-export type GalleryPhoto = { src: string; alt: string };
+// `fit: "contain"` is for cutouts on a transparent background (e.g. the blisk):
+// the whole part is shown on white instead of being cropped to fill the square.
+export type GalleryPhoto = { src: string; alt: string; fit?: "contain" };
 
 function Arrow({ dir }: { dir: "left" | "right" }) {
   return (
@@ -41,9 +43,17 @@ export function IndustryGallery({ photos }: { photos: GalleryPhoto[] }) {
         {photos.map((p) => (
           <div
             key={p.src}
-            className="relative aspect-square w-[230px] shrink-0 overflow-hidden rounded-2xl bg-surface ring-1 ring-hairline sm:w-[260px]"
+            className={`relative aspect-square w-[230px] shrink-0 overflow-hidden rounded-2xl ring-1 ring-hairline sm:w-[260px] ${
+              p.fit === "contain" ? "bg-white" : "bg-surface"
+            }`}
           >
-            <Image src={p.src} alt={p.alt} fill className="object-cover" sizes="260px" />
+            <Image
+              src={p.src}
+              alt={p.alt}
+              fill
+              className={p.fit === "contain" ? "object-contain p-4" : "object-cover"}
+              sizes="260px"
+            />
           </div>
         ))}
       </div>

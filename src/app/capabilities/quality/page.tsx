@@ -81,6 +81,13 @@ export default function QualityPage() {
               height={280}
               className="h-auto w-40 object-contain sm:w-56"
             />
+            <Image
+              src="/images/cmmc-level-2.png"
+              alt="CMMC Level 2 Certified"
+              width={523}
+              height={505}
+              className="h-auto w-40 object-contain sm:w-56"
+            />
           </div>
           <div>
             <h2 className="text-3xl font-extrabold text-ink sm:text-4xl">Quality</h2>
