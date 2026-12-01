@@ -256,6 +256,131 @@ const openings: Opening[] = [
       },
     ],
   },
+  {
+    title: "5-Axis CNC Programmer",
+    meta: ["Full Time", "Ann Arbor, MI 48108", "Machining & Programming", "$35–55 per hour, based on experience in the trade"],
+    pdf: "/docs/azoth-5-axis-cnc-programmer.pdf",
+    blocks: [
+      { kind: "h", text: "About Azoth" },
+      {
+        kind: "p",
+        text: "Metal parts are everywhere. Most people don’t think about how they’re made. We’re changing that.",
+      },
+      {
+        kind: "p",
+        text: "Azoth is building the future of metal manufacturing, using metal 3D printing and 5-axis machining to produce small, complex metal parts that were previously impossible or impractical to make. Our customers span automotive, defense, luxury goods, and medical industries.",
+      },
+      {
+        kind: "p",
+        text: "We’re a small, ambitious team in Ann Arbor, MI, growing fast. If you want work that matters on day one, technology that’s genuinely cutting-edge, and a ceiling as high as your ambition, this is the place.",
+      },
+      { kind: "h", text: "Role Summary" },
+      {
+        kind: "p",
+        text: "In this role you will program, simulate, and prove out complex multi-axis machined parts, the ones that demand intricate setups and inventive tool-pathing, and hand off finished, trusted programs for automated production.",
+      },
+      { kind: "h", text: "Core Responsibilities" },
+      { kind: "sub", text: "Programming" },
+      {
+        kind: "ul",
+        items: [
+          "Program complex 5-axis (simultaneous and 3+2) parts in Mastercam or Fusion 360",
+          "Develop advanced tool-pathing strategies that maximize quality, tool life, and cycle time",
+          "Create programs for mill-turn operations where applicable",
+          "Post-process code for the target machine control (Fanuc, Mazatrol, Heidenhain)",
+          "Interpret models, GD&T, and customer drawings to define machining approach",
+        ],
+      },
+      { kind: "sub", text: "Setups & Workholding" },
+      {
+        kind: "ul",
+        items: [
+          "Plan intricate multi-operation setups and fixturing strategies",
+          "Select cutting tools, holders, and tool assemblies",
+          "Define probing routines, work offsets, and datum strategies",
+        ],
+      },
+      { kind: "sub", text: "Simulation & Prove-Out" },
+      {
+        kind: "ul",
+        items: [
+          "Simulate full machine kinematics to verify collision-free programs",
+          "Prove out programs on the machine and refine for first-article success",
+          "Validate programs meet dimensional and surface-finish requirements",
+          "Iterate quickly on issues found during prove-out",
+        ],
+      },
+      { kind: "sub", text: "Automation Hand-Off" },
+      {
+        kind: "ul",
+        items: [
+          "Release robust, proven programs ready for automated, lights-out production",
+          "Document setups, tool lists, offsets, and run instructions",
+          "Partner with production on repeatability and handoff training",
+          "Support continuous improvement of programming standards and libraries",
+          "Work with AM and quality teams on hybrid additive-to-machined parts",
+        ],
+      },
+      { kind: "h", text: "Qualifications" },
+      { kind: "sub", text: "Required" },
+      {
+        kind: "ul",
+        items: [
+          "Hands-on experience programming in Mastercam or Fusion 360",
+          "Proven 5-axis programming experience on complex parts",
+          "Strong understanding of machining, tooling, and workholding",
+          "Ability to read drawings and GD&T",
+          "Must be a U.S. citizen (ITAR/EAR applies)",
+        ],
+      },
+      { kind: "sub", text: "Preferred" },
+      {
+        kind: "ul",
+        items: [
+          "Fanuc control experience",
+          "Mazatrol experience",
+          "Heidenhain experience",
+          "Mill-turn programming experience",
+          "Experience with automation, robotic loading, or lights-out machining",
+          "Experience with hard-to-machine metals",
+        ],
+      },
+      { kind: "h", text: "What Success Looks Like" },
+      {
+        kind: "ul",
+        items: [
+          "Complex parts run clean on the first prove-out, with no crashes and no surprises.",
+          "Programs are simulated, documented, and ready to hand off to automation.",
+          "Your toolpaths set the standard for quality and cycle time in the shop.",
+          "The team trusts your programs to run without anyone standing over the machine.",
+        ],
+      },
+      { kind: "h", text: "Why Azoth?" },
+      {
+        kind: "ul",
+        items: [
+          "$35–55 per hour, based on experience in the trade",
+          "Healthcare & retirement savings",
+          "Health, Dental, Vision & Wellness",
+          "Program the toughest parts in the shop, not repeat jobs",
+          "Work alongside cutting-edge additive + automation technology",
+          "Collaborative, high-energy team culture",
+        ],
+      },
+      { kind: "h", text: "Tools & Controls" },
+      {
+        kind: "ul",
+        items: [
+          "Mastercam or Fusion 360 (required)",
+          "Fanuc control",
+          "Mazatrol",
+          "Heidenhain",
+          "Mill-turn platforms",
+          "Full machine & toolpath simulation",
+        ],
+      },
+    ],
+  },
 ];
 
 const qualities = [
