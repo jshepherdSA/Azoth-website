@@ -372,24 +372,19 @@ export default function CncPage() {
         <div className="container-az space-y-12">
           {/* Defense */}
           <div className="relative rounded-3xl bg-[#26262e] px-8 py-8 text-white sm:px-12 sm:py-10 lg:flex lg:min-h-[20rem] lg:items-center lg:px-14 lg:py-8">
-            <div className="grid w-full items-center gap-10 lg:grid-cols-2">
-              <div className="relative h-52 w-full">
-                <Image
-                  src="/images/defense-heat-exchanger.png"
-                  alt="Copper heat exchanger cores with internal lattice structures"
-                  width={893}
-                  height={338}
-                  className="absolute -bottom-2.5 -left-[74px] h-[66%] w-auto max-w-none rotate-[26deg] object-contain"
-                  sizes="(max-width: 1024px) 90vw, 40vw"
-                />
-                {/* Blisk in front, lower right, both spilling slightly past the box. */}
+            <div className="grid w-full items-center gap-10 lg:grid-cols-2 lg:self-stretch">
+              {/* On desktop this column fills the box's full inner height, so the
+                  blisk can be centered in it and run past the box's top
+                  and bottom edges: the box's 2rem padding plus a 1rem overhang, which shows
+                  as about 7px once the image's transparent margin is taken off. */}
+              <div className="relative h-52 w-full lg:h-auto lg:self-stretch">
                 <Image
                   src="/images/defense-blisk.png"
                   alt="Machined Inconel 718 blisk"
                   width={679}
                   height={574}
-                  className="absolute right-14 -top-12 h-[115%] w-auto max-w-none object-contain drop-shadow-2xl"
-                  sizes="(max-width: 1024px) 45vw, 22vw"
+                  className="absolute left-1/2 top-1/2 h-[110%] w-auto max-w-none -translate-x-1/2 -translate-y-1/2 object-contain drop-shadow-2xl lg:-top-12 lg:h-[calc(100%+6rem)] lg:translate-y-0"
+                  sizes="(max-width: 1024px) 60vw, 35vw"
                 />
               </div>
               <div>
@@ -444,14 +439,14 @@ export default function CncPage() {
                 Explore consumer electronics manufacturing
               </Link>
             </div>
-            {/* Glasses sit on top of the box, sized off the box height so they
-                just clear its top and bottom edges at any breakpoint. */}
+            {/* Glasses sit level on the left of the box, centered vertically and
+                sized off the box height so they scale with it at any breakpoint. */}
             <Image
-              src="/images/Ray-Ban_Stories.png"
+              src="/images/oakley-hstn-flipped.png"
               alt="Smart glasses"
-              width={1672}
-              height={941}
-              className="pointer-events-none absolute left-10 top-1/2 hidden h-[76%] w-auto max-w-none xl:h-[92%] -translate-y-[38%] -rotate-[20deg] object-contain drop-shadow-2xl lg:block"
+              width={1584}
+              height={702}
+              className="pointer-events-none absolute left-10 top-1/2 hidden h-[55%] w-auto max-w-none xl:h-[81%] -translate-y-[39%] object-contain drop-shadow-2xl lg:block"
               sizes="(max-width: 1023px) 0px, 45vw"
             />
           </div>

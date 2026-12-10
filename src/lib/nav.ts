@@ -13,8 +13,8 @@ export const mainNav: NavItem[] = [
     label: "Capabilities",
     href: "/capabilities",
     children: [
-      { label: "Binder Jetting", href: "/capabilities/binder-jetting" },
-      { label: "LMM", href: "/capabilities/lithography-metal-manufacturing" },
+      // Binder Jetting and LMM are left out of this menu on purpose. Their pages
+      // still exist and are linked from their design guidelines pages.
       { label: "Polymer Printing", href: "/capabilities/polymer-printing" },
       { label: "CNC Machining", href: "/capabilities/cnc" },
       { label: "Finishing", href: "/capabilities/post-processing" },
@@ -26,10 +26,10 @@ export const mainNav: NavItem[] = [
     label: "Industries",
     href: "/industries",
     children: [
-      { label: "Automotive", href: "/industries/automotive" },
-      { label: "Medical", href: "/industries/medical" },
       { label: "Defense", href: "/industries/defense-industry" },
+      { label: "Medical", href: "/industries/medical" },
       { label: "Consumer Electronics", href: "/industries/consumer-electronics" },
+      { label: "Automotive", href: "/industries/automotive" },
     ],
   },
   {

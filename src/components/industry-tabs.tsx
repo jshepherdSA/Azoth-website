@@ -17,13 +17,14 @@ type Industry = {
 };
 
 const industries: Industry[] = [
+  // Tab order; the first one is shown by default.
   {
-    key: "automotive",
-    label: "Automotive",
-    body: "Azoth is seamlessly incorporated with over 15 Tier-One Automotive Suppliers and Original Equipment Manufacturers (OEMs), boasting a portfolio of over 50 distinctive components currently in serial production, each accompanied by robust levels three and four Production Part Approval Process (PPAP) documentation.",
-    href: "/industries/automotive",
-    image: "/images/automotive-feature.jpg",
-    fit: "cover",
+    key: "defense",
+    label: "Defense",
+    body: "Azoth partners with defense and national security manufacturers to produce mission-critical components through secure, U.S.-based additive manufacturing, combining ITAR-compliant processes, advanced materials, and rapid production capabilities for demanding applications.",
+    href: "/industries/defense-industry",
+    image: "/images/defense-new-1.png",
+    fit: "contain",
   },
   {
     key: "medical",
@@ -34,20 +35,20 @@ const industries: Industry[] = [
     fit: "contain",
   },
   {
-    key: "defense",
-    label: "Defense",
-    body: "Azoth partners with defense and national security manufacturers to produce mission-critical components through secure, U.S.-based additive manufacturing, combining ITAR-compliant processes, advanced materials, and rapid production capabilities for demanding applications.",
-    href: "/industries/defense-industry",
-    image: "/images/defense-new-1.png",
-    fit: "contain",
-  },
-  {
     key: "consumer-electronics",
     label: "Consumer Electronics",
     body: "Azoth enables consumer electronics companies to accelerate product development and production through advanced metal additive manufacturing, delivering complex, miniaturized components with high precision, rapid iteration, and scalable manufacturing flexibility.",
     href: "/industries/consumer-electronics",
-    image: "/images/Ray-Ban_Stories.png",
+    image: "/images/oakley-hstn-flipped.png",
     fit: "contain",
+  },
+  {
+    key: "automotive",
+    label: "Automotive",
+    body: "Azoth is seamlessly incorporated with over 15 Tier-One Automotive Suppliers and Original Equipment Manufacturers (OEMs), boasting a portfolio of over 50 distinctive components currently in serial production, each accompanied by robust levels three and four Production Part Approval Process (PPAP) documentation.",
+    href: "/industries/automotive",
+    image: "/images/automotive-feature.jpg",
+    fit: "cover",
   },
 ];
 

@@ -156,10 +156,10 @@ export default function ConsumerElectronicsPage() {
           </h2>
           <div className="mt-12 grid items-center gap-12 lg:grid-cols-2">
             <Image
-              src="/images/Ray-Ban_Stories.png"
+              src="/images/oakley-hstn-flipped.png"
               alt="Smart glasses"
-              width={1672}
-              height={941}
+              width={1584}
+              height={702}
               className="mx-auto h-auto w-full max-w-xl"
               sizes="(max-width:1024px) 100vw, 50vw"
             />
