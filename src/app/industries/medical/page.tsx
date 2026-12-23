@@ -98,6 +98,7 @@ export default function MedicalPage() {
           width: 2400,
           height: 1600,
         }}
+        photo="plain"
         imagePosition="object-[30%_center]"
       />
       <CertStrip />

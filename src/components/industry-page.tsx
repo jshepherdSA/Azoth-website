@@ -15,6 +15,7 @@ const CONTACT_LABEL = "Talk to an Azoth Expert";
 /**
  * Dark hero with the photo filling the right half, edge to edge.
  * `photo: "fade"` melts the photo's left edge into the dark background.
+ * `photo: "plain"` shows the photo as it is, with a clean edge.
  * `photo: "white"` is for a product shot on white: the photo keeps its own white
  * half and is never cropped.
  */
@@ -30,7 +31,7 @@ export function IndustryHero({
   title: string;
   text: string;
   image: { src: string; alt: string; width: number; height: number };
-  photo?: "fade" | "white";
+  photo?: "fade" | "plain" | "white";
   imagePosition?: string;
 }) {
   return (
@@ -76,7 +77,7 @@ export function IndustryHero({
           photo === "white" ? "bg-white" : ""
         }`}
       >
-        {/* Lighten: anything darker than the page's near-black takes its color, so
+        {/* Lighten (fade only): anything darker than the page's near-black takes its color, so
             a photo shot on black has no visible edge. */}
         <Image
           {...image}
@@ -87,7 +88,7 @@ export function IndustryHero({
           className={`h-auto w-full lg:h-full ${
             photo === "white"
               ? "lg:object-contain lg:p-6"
-              : `lg:object-cover lg:mix-blend-lighten ${imagePosition}`
+              : `lg:object-cover ${photo === "fade" ? "lg:mix-blend-lighten" : ""} ${imagePosition}`
           }`}
         />
         {photo === "fade" && (
