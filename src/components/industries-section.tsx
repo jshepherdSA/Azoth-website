@@ -19,7 +19,9 @@ export function IndustriesSection() {
             Industries
           </span>
           <h2 className="mt-3 text-3xl font-extrabold text-ink sm:text-4xl">
-            Engineering Innovation Across Every Sector
+            <span className="bg-gradient-to-r from-ink via-brand-dark via-20% to-brand to-75% bg-clip-text text-transparent">
+              Engineering Innovation Across Every Sector
+            </span>
           </h2>
           <p className="mt-4 leading-relaxed text-muted-soft">
             We serve a diverse range of industries where precision, performance, and speed matter
